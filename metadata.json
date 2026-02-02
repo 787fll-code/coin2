@@ -1,0 +1,7 @@
+{
+  "name": "Copy of NumisScan AI",
+  "description": "Professional-grade AI-powered coin identification and numismatic analysis platform.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
